@@ -3,3 +3,4 @@ BMW,15,180
 Porshe,12,200
 Lamborghini,18,170
 Mercedes,20,260
+Kassaina,40,300
