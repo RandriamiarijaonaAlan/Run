@@ -1,5 +1,2 @@
-# name, acceleration_kmh_per_sec, max_speed_kmh
-BMW,15,180
-Porshe,12,200
-Lamborghini,18,170
-Mercedes,20,260
+# name, acceleration_kmh_per_sec, max_speed_kmh, nitro_kg
+BMW,10,300,0.05
